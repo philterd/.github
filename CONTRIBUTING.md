@@ -17,3 +17,7 @@ Signed-off-by: Jane Doe <jane.doe@example.com>
 ```
 
 To sign off commits already on your branch, run `git rebase --signoff main` and force-push the branch. A required check on each pull request verifies the sign-off.
+
+### Contributor License Agreement
+
+Contributors also sign the [Philterd Individual Contributor License Agreement](https://github.com/philterd/.github/blob/cla-v1/CLA.md) (ICLA). In repositories that collect it, a bot comments on your first pull request with how to sign: post the comment it gives, exactly as written. One signature covers every Philterd repository, and the pull request cannot be merged until everyone who committed to it has signed.
